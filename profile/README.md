@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://teamvanilla.org"><img src="banner.png" alt="TeamVanilla. We take old PC games apart and write down how they work. Game research and development since 2018."></a>
+  <a href="https://teamvanilla.dev"><img src="banner.png" alt="TeamVanilla. We take old PC games apart and write down how they work. Game Research and Development since 2018."></a>
 </p>
 
 TeamVanilla is a game development and research company, founded in 2018. We work out how a game's executable and data files are put together, publish what we can prove, and build tools, mods and rebuilds on it. We also make games of our own.
